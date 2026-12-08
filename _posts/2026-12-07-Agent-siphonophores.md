@@ -31,9 +31,9 @@ I would call the latter an **agent siphonophore**.
 
 The name comes from siphonophores, colonial marine organisms composed of specialized individuals that function together as an integrated whole. The Portuguese man-of-war is a familiar example. Its constituent individuals perform different functions, but understanding the entire organism does not ordinarily require reasoning about each of them separately.
 
-![A physonect siphonophore](https://commons.wikimedia.org/wiki/File:Physonect_siphonophore_Puerto_Rico_April_2015.png)
+![A physonect siphonophore](2026-12-07-Agent-siphonophores/Physonect_siphonophore_Puerto_Rico_April_2015.png)
 
-*A siphonophore consists of specialized individuals functioning together as an integrated organism. Image courtesy of NOAA, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Physonect_siphonophore_Puerto_Rico_April_2015.png).*
+*A siphonophore consists of specialized individuals functioning together as an integrated organism. Image courtesy of NOAA, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/w/index.php?title=File:Physonect_siphonophore_Puerto_Rico_April_2015.png&oldid=1047358991).*
 
 Similarly, an agent siphonophore consists of several collaborating LLM instances that collectively aspire to function as one effective agent.
 
