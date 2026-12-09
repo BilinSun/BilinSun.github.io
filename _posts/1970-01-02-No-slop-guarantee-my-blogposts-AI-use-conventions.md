@@ -13,7 +13,11 @@ My house rules here upfront:
 - I will always at least disclose the existence of AI use, and often explain how exactly I use AI. If I do not mention AI assistance at all, that means that I conceived and wrote the blogpost without the immediate influence of AI at all, barring at most some questions I consult AI about English, given that I'm an ESL speaker.
 - As of now, I uphold no-slop quality by ensuring that my writings contain ideas that you cannot obtain by simply prompting AI with a generic request without already hinting at the ideas in your prompt.
 
-The following explains the second rule in more details.
+Therefore, there's always something you get from reading my posts that you can't get from talking to chatbots alone. Nonetheless, the predominantly hand-written posts can be worth reading in the entirety, whereas the predominantly AI-written posts (even if they contain human insight) could be fed to an AI for a TL;DR before you decide on whether to dig deeper. AI write-ups can spend disproportionate lengths on trivial matters, while leaving the core idea underdeveloped. This can sometimes be too subtle to catch even as I peruse the post prior to publication, but you do feel after a few hours of reading AI contents that you attention wasn't all expended worthily. In contrast, my hand-written posts usually have thoughts dedicated into every sentence whether it needs to be read by a human.
+
+The following explains the second aforementioned rule in more details.
+
+---
 
 "Slop" has existed both [in name](https://web.archive.org/web/20210304062946/https://flatironcomm.com/communications-slop/) and [in essence](https://www.bloodinthemachine.com/p/the-original-slop-how-capitalism) before LLMs came of age. I'm no linguist and have not done extensive research in the term, so I do not venture to define "slop" definitively, but even then, it is probably safe to conclude that AI use is not necessary for a piece of work to qualify as slop.
 
