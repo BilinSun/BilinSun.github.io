@@ -4,5 +4,5 @@ title: Blog
 ---
 
 {% for post in site._posts %}
-  - [{{ post.title }}]({{ post.url }})
+  - [{{ post.title }}]({{ post.url | relative_url }})
 {% endfor %}
