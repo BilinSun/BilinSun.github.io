@@ -11,11 +11,6 @@ email: "BilinSun02@outlook.com"
 
 theme: "minima"
 
-header_pages:
-  - index.md
-  - archive.md
-  - tags.md
-
 rss: rss
 
 kramdown:
