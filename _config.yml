@@ -13,7 +13,7 @@ theme: "minima"
 
 header_pages:
   - index.md
-  - archive.md
+  - blog.md
   - tags.md
 
 rss: rss
